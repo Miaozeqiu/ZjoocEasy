@@ -1,15 +1,22 @@
 
 # 本站的更新日志
+
+## 2026/12/1
+1. <span class="new">发布</span>[助手] 发布 [v2.1.5](https://github.com/Miaozeqiu/ZjoocEasyJS/releases/tag/v2.1.5)
+2. <span class="improve">优化</span>[助手] 面板、弹窗和通知改为手绘纸张风格
+3. <span class="new">新增</span>[助手] 整页试卷和答题卡增加答题进度提示，填空题备选答案支持点选复制
+4. <span class="improve">优化</span>[助手] 重做课件选择弹窗，按章节显示视频和文档
+5. <span class="improve">优化</span>[助手] 改进对页面上可见编辑器的识别
+
 ## 2026/10/3
-1. <span class="fix">修复</span>[助手] 修复不开启课件速刷时自动播放定位失败的问题，章节数据获取更稳定
+1. <span class="fix">修复</span>[助手] 修复自动播放定位失败的问题，章节数据获取更稳定
 2. <span class="improve">优化</span>[助手] 面板改为玻璃风格，答案标注ZError题库来源，并避免窗口被拖出屏幕
 
 ## 2025/9/16
 1. <span class="fix">修复</span>[助手] 修复无法获取章节信息的问题
 
 ## 2025/6/18
-1. <span class="improve">优化</span>[助手]课件速刷不依赖于ZError，提高了可用性
-2. <span class="fix">修复</span>[助手]回看试卷无法显示答案
+1. <span class="fix">修复</span>[助手]回看试卷无法显示答案
 
 ## 2025/6/12
 1. <span class="improve">优化</span> [题库]题库配置改为使用POST请求以适应ocs
@@ -36,8 +43,7 @@
 
 ## 2025/3/16
 1. <span class="improve">改进</span> [助手]在点击自动播放时,会跳出任务列表选项
-3. <span class="improve">改进</span> [助手]数学公式显示优化
-2. <span class="new">新增</span> [助手]课件速刷功能
+2. <span class="improve">改进</span> [助手]数学公式显示优化
 
 
 ## 2025/3/05

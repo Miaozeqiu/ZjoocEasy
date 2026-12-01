@@ -45,17 +45,9 @@
 
 
 ## 常见问题
-1. [为什么我所有的任务点都已完成，但还是没有满分?](frequently-asked-questions.md#为什么我所有的任务点都已完成，但还是没有满分)
-2. [插件开启【考试模式】后窗口消失了？原本的答案不见了？](frequently-asked-questions.md#_2-插件开启考试模式后-窗口消失了-原本的答案不见了)
+1. [任务点都已完成，为什么还没满分？](frequently-asked-questions.md#watch-progress)
 
 
 ## 💬交流分享
 
 加入我们的社群：[QQ群(893430736)](https://qm.qq.com/q/478bMeB3zi)、[QQ频道(pd31204123)](https://pd.qq.com/s/51jqhjhn9)
-
-## ☕待更新的Issues
-1. 2.1.4 已修复：不开启课件速刷时，自动播放可能因章节数据不稳定而定位失败。请更新到最新脚本；若仍出现异常，请向开发者反馈。
-
-
-
-

@@ -37,8 +37,8 @@ export default defineConfig({
     
     // Viewport and Mobile
     ['meta', { name: 'viewport', content: 'width=device-width, initial-scale=1.0' }],
-    ['meta', { name: 'theme-color', content: '#fff', media: '(prefers-color-scheme: light)' }],
-    ['meta', { name: 'theme-color', content: '#1b1a1f', media: '(prefers-color-scheme: dark)' }],
+    ['meta', { name: 'theme-color', content: '#fbf1df', media: '(prefers-color-scheme: light)' }],
+    ['meta', { name: 'theme-color', content: '#312923', media: '(prefers-color-scheme: dark)' }],
     
     // Structured Data
     ['script', { type: 'application/ld+json' }, JSON.stringify({
@@ -63,7 +63,8 @@ export default defineConfig({
   themeConfig: {
     logo:"/images/%E5%9C%A8%E6%B5%99%E5%AD%A6%E5%9B%BE%E6%A0%87.png",
     nav: [
-      { text: '首页', link: '/home/about' },
+      { text: '首页', link: '/' },
+      { text: '使用文档', link: '/home/about', activeMatch: '^/home/(?!log(?:[./]|$))' },
       { text: '日志', link: '/home/log' }
     ],
     footer: {
@@ -76,14 +77,12 @@ export default defineConfig({
         items: [
           { text: '简介', link: '/home/about' },
           { text: '日志', link: '/home/log' },
-          { text: '外卖红包', link: '/home/takeout-red-envelopes' },
         ],
       },
       {
         text: '使用',
         items: [
           { text: '插件安装', link: '/home/web-plugin' },
-          { text: '课件速刷', link: '/home/QuickCoursewareBrowsing' },
           { text: 'ZError 在线题库', link: 'https://tiku.zerror.cc' },
           { text: '学习通网课助手教程', link: 'https://docs.zerror.cc/online/API' },
           // { text: '获取API Key', link: '/home/GetAPIKey'},
