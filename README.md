@@ -2,7 +2,7 @@
   
 <img src="https://www.helloimg.com/i/2025/01/09/677fe95941a05.png" width="80" height="80" /> 
 
-# ZjoocEazy|在浙学网课助手 [![GitHub Repo stars](https://img.shields.io/github/stars/Miaozeqiu/ZjoocEasyJS?style=flat-square)](https://github.com/Miaozeqiu/ZjoocEasyJS)
+# ZjoocEazy|在浙学网课助手 ![GitHub Repo stars](https://img.shields.io/github/stars/Miaozeqiu/ZjoocEasyJS)
 
 > 在浙学平台的网页插件|答案显示|一键刷课|解除粘贴限制
 
@@ -21,7 +21,7 @@
 
 ## 效果展示 
 
-![在浙学助手 v2.1.5 效果展示](https://share.m0zey.com/i/UtUMlurV.png)
+![在浙学助手 v2.1.5 效果展示](https://share.m0zey.com/i/AO1pTJQq.png)
 </div>
 <div align="center">
 
