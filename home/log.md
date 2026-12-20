@@ -1,6 +1,12 @@
 
 # 在浙学助手更新日志
 
+## 2026/12/21 · v2.1.7
+1. <span class="new">发布</span>[助手] 发布 [v2.1.7](https://github.com/Miaozeqiu/ZjoocEasyJS/releases/tag/v2.1.7)
+2. <span class="fix">修复</span>[助手] 修复答题卡切题时，选项或填空框加载较慢导致漏答的问题
+3. <span class="improve">优化</span>[助手] 等待 5 秒仍未加载完整时，自动答题会停止并提示题号
+4. <span class="improve">优化</span>[助手] 自动答题按钮换用闪电动效和圆角进度条
+
 ## 2026/12/21
 1. <span class="new">发布</span>[助手] 发布 [v2.1.6](https://github.com/Miaozeqiu/ZjoocEasyJS/releases/tag/v2.1.6)
 2. <span class="improve">优化</span>[助手] 面板、弹窗和通知换上小熊猫主题

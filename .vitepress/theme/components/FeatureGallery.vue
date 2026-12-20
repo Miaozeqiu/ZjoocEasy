@@ -46,7 +46,9 @@ function show(feature: typeof features[number]) {
               <span>视频倍速 <em>2×</em></span>
             </template>
             <template v-else>
-              <span>停止自动答题　1/8 题</span>
+              <span class="answer-progress">
+                <i aria-hidden="true"></i>停止自动答题 <small>1 / 8 题</small>
+              </span>
               <span>显示答案</span>
             </template>
           </div>
@@ -195,6 +197,49 @@ header button {
 .mini img { width: 5cqw; border-radius: 1cqw; }
 .mini span { background: #ffefce; padding: 1.5cqw; border-radius: 2cqw; box-shadow: 0 .5cqw 1cqw #89471357; }
 .mini span:first-of-type { background: #b6ee5a; color: #39581a; }
+.mini span.answer-progress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1cqw;
+  position: relative;
+  padding-bottom: 2.5cqw;
+  color: #a5581b;
+  background: linear-gradient(#fff19b, #ffdf67);
+}
+.answer-progress small { color: #46691b; font-size: .87em; }
+.answer-progress i {
+  display: grid;
+  place-items: center;
+  width: 4cqw;
+  height: 4cqw;
+  border-radius: 50%;
+  background: linear-gradient(#ffb32a, #ec7911);
+  box-shadow: inset 0 .2cqw .2cqw #fff0a1, 0 .3cqw 0 #bf6117;
+}
+.answer-progress i::before {
+  content: '';
+  width: 72%;
+  height: 72%;
+  background: #fffbd8;
+  clip-path: polygon(51% 4%, 87% 4%, 64% 39%, 94% 39%, 34% 98%, 44% 56%, 12% 56%);
+}
+.answer-progress::after {
+  content: '';
+  position: absolute;
+  inset: auto 8% 1.1cqw;
+  height: .85cqw;
+  border-radius: 1cqw;
+  box-shadow: inset 0 .2cqw .3cqw #ad601e66;
+  background: linear-gradient(to right, #91cf28 12.5%, #e9b54c 12.5%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .answer-progress i { animation: flash-pop 310ms ease-out; }
+}
+@keyframes flash-pop {
+  36% { transform: translateY(-.4cqw) scale(1.12) rotate(-9deg); }
+  75% { transform: scale(.96) rotate(3deg); }
+}
 .mini em { color: #315e96; font-style: normal; margin-left: 7cqw; }
 .preview-body p { text-align: left; margin: 0 22px; line-height: 1.7; font-weight: 600; font-size: 15px; }
 @container (max-width: 830px) {
