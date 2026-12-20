@@ -1,4 +1,31 @@
 {
   "buildCommand": "npm run build",
-  "outputDirectory": ".vitepress/dist"
+  "outputDirectory": ".vitepress/dist",
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/home/about.html",
+      "destination": "/home/about",
+      "statusCode": 301
+    },
+    {
+      "source": "/home/log.html",
+      "destination": "/home/log",
+      "statusCode": 301
+    },
+    {
+      "source": "/home/web-plugin.html",
+      "destination": "/home/web-plugin",
+      "statusCode": 301
+    },
+    {
+      "source": "/home/frequently-asked-questions.html",
+      "destination": "/home/frequently-asked-questions",
+      "statusCode": 301
+    }
+  ]
 }

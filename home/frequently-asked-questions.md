@@ -1,11 +1,10 @@
 <script setup lang="ts">
-import { onMounted, onUnmounted, ref } from 'vue'
-
-const question = ref<HTMLDetailsElement>()
+import { onMounted, onUnmounted } from 'vue'
+import { questions } from '../.vitepress/assistant'
 
 function openLinkedQuestion() {
-  const details = question.value
-  if (details && window.location.hash === '#' + details.id) {
+  const details = document.getElementById(window.location.hash.slice(1))
+  if (details instanceof HTMLDetailsElement && details.classList.contains('faq-card')) {
     details.open = true
   }
 }
@@ -19,14 +18,15 @@ onUnmounted(() => window.removeEventListener('hashchange', openLinkedQuestion))
 
 # 常见问题
 
-<details ref="question" id="watch-progress" class="faq-card">
+<details v-for="question in questions" :key="question.id" :id="question.id" class="faq-card">
   <summary>
-    <span>任务点都已完成，为什么还没满分？</span>
+    <span>{{ question.title }}</span>
     <span class="faq-toggle" aria-hidden="true"></span>
   </summary>
   <div class="faq-answer">
-    <p>视频播放结束后，如果观看时长仍显示为 0，任务点即使已完成，分数也可能未满。可以重新观看该视频，再打开进度详情确认观看时长是否更新。</p>
-    <div class="faq-gallery">
+    <p>{{ question.answer }}</p>
+    <a v-if="question.link" :href="question.link">{{ question.label }}</a>
+    <div v-if="question.id === 'watch-progress'" class="faq-gallery">
       <figure>
         <img src="/images/查看详情.png" alt="课程页面上的查看详情入口" width="2011" height="1842" loading="lazy">
         <figcaption>查看详情</figcaption>
@@ -43,10 +43,10 @@ onUnmounted(() => window.removeEventListener('hashchange', openLinkedQuestion))
 .faq-card {
   margin-top: 24px;
   overflow: hidden;
-  border: 1px solid var(--paper-rule);
-  border-radius: var(--paper-radius);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 18px;
   background: var(--vp-c-bg-elv);
-  box-shadow: 2px 3px var(--paper-stack);
+  box-shadow: var(--lift);
   scroll-margin-top: 84px;
 }
 
@@ -59,8 +59,7 @@ onUnmounted(() => window.removeEventListener('hashchange', openLinkedQuestion))
   padding: 17px 18px;
   cursor: pointer;
   list-style: none;
-  background: var(--paper-dots) 0 0 / 8px 8px,
-    color-mix(in srgb, var(--paper-yellow) 61%, var(--vp-c-bg-elv));
+  background: color-mix(in srgb, var(--honey) 61%, var(--vp-c-bg-elv));
   color: var(--vp-c-text-1);
   font-size: clamp(15px, 2.4vw, 17px);
   font-weight: 600;
@@ -71,7 +70,7 @@ onUnmounted(() => window.removeEventListener('hashchange', openLinkedQuestion))
 
 .faq-card > summary:hover,
 .faq-card[open] > summary {
-  background-color: color-mix(in srgb, var(--paper-yellow) 83%, var(--vp-c-bg-elv));
+  background-color: color-mix(in srgb, var(--honey) 83%, var(--vp-c-bg-elv));
 }
 
 .faq-card > summary:focus-visible {
@@ -83,10 +82,10 @@ onUnmounted(() => window.removeEventListener('hashchange', openLinkedQuestion))
   position: relative;
   width: 28px;
   height: 27px;
-  border: 1px solid var(--paper-edge);
-  border-radius: 7px 8px 6px 9px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
   background: var(--vp-c-bg-elv);
-  box-shadow: 1px 2px var(--paper-stack);
+  box-shadow: 0 2px 3px #633c1233;
   color: var(--vp-c-text-2);
 }
 
@@ -108,10 +107,12 @@ onUnmounted(() => window.removeEventListener('hashchange', openLinkedQuestion))
 
 .faq-answer {
   padding: 16px 18px 18px;
-  border-top: 1px dashed var(--paper-rule);
+  border-top: 1px solid var(--vp-c-divider);
 }
 
 .faq-answer p { margin: 0 0 14px; line-height: 1.8; }
+
+.faq-answer p:last-child { margin-bottom: 0; }
 
 .faq-gallery {
   display: grid;
@@ -125,7 +126,7 @@ onUnmounted(() => window.removeEventListener('hashchange', openLinkedQuestion))
   display: block;
   width: 100%;
   height: auto;
-  border: 1px solid var(--paper-rule);
+  border: 1px solid var(--vp-c-divider);
   border-radius: 9px;
 }
 

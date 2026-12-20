@@ -124,7 +124,7 @@ title: 跳转页面
 
 
 
-正在跳转到题库网站，如果没有自动跳转，请[点击这里](https://app.zaizhexue.top/docs/online/API)。
+正在跳转到题库网站，如果没有自动跳转，请[点击这里](https://docs.zerror.cc/docs/online/API)。
 
 
 

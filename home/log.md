@@ -1,5 +1,15 @@
 
-# 本站的更新日志
+# 在浙学助手更新日志
+
+## 2026/12/21
+1. <span class="new">发布</span>[助手] 发布 [v2.1.6](https://github.com/Miaozeqiu/ZjoocEasyJS/releases/tag/v2.1.6)
+2. <span class="improve">优化</span>[助手] 面板、弹窗和通知换上小熊猫主题
+3. <span class="new">新增</span>[助手] 课件支持全选、取消全选和仅选未完成，并显示已选数量
+4. <span class="new">新增</span>[助手] 自动答题间隔支持左右拖动调整，每次增减 1 秒
+5. <span class="improve">优化</span>[助手] 改进视频缓冲和连续播放，高清播放持续卡顿时会尝试切换到标清
+6. <span class="fix">修复</span>[助手] 修复部分页面不显示浮窗的问题，按 Shift+F9 可展开面板并重置位置
+7. <span class="fix">修复</span>[助手] 恢复整页作业的自动答题入口，保留已手动填写的答案
+8. <span class="fix">修复</span>[助手] 修复登录页验证码识别失效的问题
 
 ## 2026/12/1
 1. <span class="new">发布</span>[助手] 发布 [v2.1.5](https://github.com/Miaozeqiu/ZjoocEasyJS/releases/tag/v2.1.5)

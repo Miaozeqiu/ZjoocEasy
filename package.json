@@ -4,7 +4,8 @@
     "dev": "vitepress dev --host 0.0.0.0",
     "docs:dev": "vitepress dev --host 0.0.0.0",
     "docs:build": "vitepress build",
-    "docs:preview": "vitepress preview"
+    "docs:preview": "vitepress preview",
+    "check:seo": "node scripts/check-seo.mjs"
   },
   "devDependencies": {
     "vitepress": "^1.6.3"

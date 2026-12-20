@@ -103,7 +103,7 @@ curl -X POST https://api.zaizhexue.top/api/query \
 ## 常见问题
 
 ### Q: 如何获取Token？
-A: 访问[ZError](https://tiku.zerror.cc)并登录，在`我的>题库配置`页可以查看到。
+A: 访问[ZError](https://tiku.zerrorai.com)并登录，在`我的>题库配置`页可以查看到。
 
 ### Q: 答案格式是什么？
 A: 多个答案用 `#` 分隔，例如：`答案1#答案2#答案3`
@@ -117,7 +117,7 @@ A: 多个答案用 `#` 分隔，例如：`答案1#答案2#答案3`
 [
   {
     "name": "ZE题库",
-    "homepage": "https://tiku.zerror.cc/",
+    "homepage": "https://tiku.zerrorai.com/",
     "url": "https://api.zaizhexue.top/api/query",
     "method": "post",
     "type": "GM_xmlhttpRequest",
@@ -146,7 +146,7 @@ A: 多个答案用 `#` 分隔，例如：`答案1#答案2#答案3`
 
 *最后更新时间: 2025-06-12*
 
-正在跳转到题库网站，如果没有自动跳转，请[点击这里](https://app.zaizhexue.top/docs/online/API)。
+正在跳转到题库网站，如果没有自动跳转，请[点击这里](https://docs.zerror.cc/docs/online/API-Documentation)。
 
 <script>
 export default {
