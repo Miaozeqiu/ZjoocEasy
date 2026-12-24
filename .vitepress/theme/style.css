@@ -7,6 +7,7 @@
 }
 
 :root {
+  --ui-font: system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif;
   --display: 'Zjooc Round', 'PingFang SC', 'Microsoft YaHei', sans-serif;
   --vp-c-bg: #f5f1ea;
   --vp-c-bg-alt: #fffaf1;
@@ -53,7 +54,7 @@
 .VPNav .VPNavBar .divider, .VPNav .content-body > *::before { display: none; }
 .VPNav .VPNavBarTitle .title {
   color: var(--vp-c-text-1);
-  font: 900 22px var(--display);
+  font: 750 22px var(--ui-font);
   border: none;
 }
 .VPNav .VPNavBarTitle .logo, .about-panda {
@@ -64,7 +65,7 @@
 .vp-doc img[src^="https://img.shields.io/"] { height: 20px; }
 .vp-doc .about-panda { margin: 0 auto 20px; width: 92px; }
 .VPNav .VPNavBarMenuLink, .VPNav .VPNavScreenMenuLink {
-  font: 900 18px var(--display);
+  font: 650 18px var(--ui-font);
   padding-inline: 17px;
 }
 .VPNav .VPNavBarMenuLink:is(.active, :hover) { color: #f77c28; }
@@ -130,10 +131,10 @@
 }
 .game-button:hover { transform: translateY(-2px); filter: brightness(1.05); }
 .game-button:active { transform: translateY(2px); }
-.nav-install { width: 134px; height: 44px; margin: 0 0 3px 12px; }
+.nav-install { font-family: var(--ui-font); font-weight: 750; width: 134px; height: 44px; margin: 0 0 3px 12px; }
 .Layout .VPFooter { padding: 24px 18px; background: var(--vp-c-bg-elv); border: 0; }
 .VPFooter a { display: inline-block; }
-.VPSidebar .VPSidebarItem.level-0 > .item .text { font: 900 19px/1.6 var(--display); }
+.VPSidebar .VPSidebarItem.level-0 > .item .text { font: 700 19px/1.6 var(--ui-font); }
 .VPSidebar .VPSidebarItem.level-1 > .item {
   margin: 4px -12px;
   padding: 3px 12px;
@@ -152,8 +153,8 @@
   box-shadow: var(--lift);
 }
 .vp-doc :is(h1,h2,h3), .VPDocFooter .pager-link .title {
-  font-family: var(--display);
-  font-weight: 900;
+  font-family: var(--ui-font);
+  font-weight: 750;
   letter-spacing: normal;
 }
 .vp-doc h2 { border: none; padding-top: 0; margin-top: 36px; }
